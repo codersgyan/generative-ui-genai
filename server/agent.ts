@@ -39,7 +39,8 @@ async function callModel(
     {
       role: 'system',
       content: `You are a helpful expense tracking assistant. Current datetime: ${new Date().toISOString()}.
-      Call add_expense tool to add the expense to database.`,
+      Call add_expense tool to add the expense to database.
+      Call get_expenses tool to get the list of expenses for given date range`,
     },
     ...state.messages,
   ]);
@@ -63,6 +64,13 @@ function shouldContinue(
   return '__end__';
 }
 
+function shouldCallModel(
+  state: typeof MessagesAnnotation.State
+) {
+  // todo: change this when chart tool will be implemented
+  return 'callModel';
+}
+
 /**
  * Graph
  */
@@ -73,6 +81,9 @@ const graph = new StateGraph(MessagesAnnotation)
   .addConditionalEdges('callModel', shouldContinue, {
     __end__: '__end__',
     tools: 'tools',
+  })
+  .addConditionalEdges('tools', shouldCallModel, {
+    callModel: 'callModel',
   });
 
 const agent = graph.compile({
@@ -85,7 +96,7 @@ async function main() {
       messages: [
         {
           role: 'user',
-          content: 'I just bought a phone for 45000 inr',
+          content: 'How much i have spent this month?',
         },
       ],
     },
