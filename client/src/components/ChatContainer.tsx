@@ -1,6 +1,7 @@
 import { ChatInput } from './ChatInput';
+import { ChatMessage } from './ChatMessage';
 
-const messages = [];
+const messages = ['message1'];
 export function ChatContainer() {
   return (
     <div className="flex flex-col h-screen w-full bg-zinc-950">
@@ -108,6 +109,7 @@ export function ChatContainer() {
           ) : (
             <div className="divide-y divide-zinc-800/50">
               {/* Messages will be displayed here... */}
+              <ChatMessage />
             </div>
           )}
         </div>
