@@ -1,0 +1,1054 @@
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "-",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " \"",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "Show",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " a",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " monthly",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " chart",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " for",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " ",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "202",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "5",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "-",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "01",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "-",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "01",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " to",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " ",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "202",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "5",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "-",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "11",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "-",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "28",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "\"\n\n",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "What",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " would",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " you",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " like",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " to",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": " do",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "?",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]
+Chunk [
+  AIMessageChunk {
+    "id": "chatcmpl-CgqiopRYNGLKFRyZmN8XQSmO5CwgZ",
+    "content": "",
+    "additional_kwargs": {},
+    "response_metadata": {
+      "model_provider": "openai",
+      "usage": {}
+    },
+    "tool_calls": [],
+    "tool_call_chunks": [],
+    "invalid_tool_calls": []
+  },
+  {
+    tags: [],
+    name: undefined,
+    thread_id: '1',
+    langgraph_step: 1,
+    langgraph_node: 'callModel',
+    langgraph_triggers: [ 'branch:to:callModel'
+    ],
+    langgraph_path: [ '__pregel_pull', 'callModel'
+    ],
+    langgraph_checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    __pregel_task_id: '6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    checkpoint_ns: 'callModel: 6cbb13b7-9da0-5795-916c-87fdc5e63a34',
+    ls_provider: 'openai',
+    ls_model_name: 'gpt-5-mini',
+    ls_model_type: 'chat',
+    ls_temperature: undefined,
+    ls_max_tokens: undefined,
+    ls_stop: undefined
+  }
+]

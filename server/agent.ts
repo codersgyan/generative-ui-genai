@@ -1,4 +1,5 @@
 import { ChatOpenAI } from '@langchain/openai';
+import type { LangGraphRunnableConfig } from '@langchain/langgraph';
 import {
   MemorySaver,
   MessagesAnnotation,
@@ -7,7 +8,7 @@ import {
 import { initDB } from './db.ts';
 import { initTools } from './tools.ts';
 import { ToolNode } from '@langchain/langgraph/prebuilt';
-import { AIMessage } from 'langchain';
+import { AIMessage, ToolMessage } from 'langchain';
 
 /**
  * Init database
@@ -32,15 +33,20 @@ const toolNode = new ToolNode(tools);
  * Call model node
  */
 async function callModel(
-  state: typeof MessagesAnnotation.State
+  state: typeof MessagesAnnotation.State,
+  config: LangGraphRunnableConfig
 ) {
   const llmWithToos = llm.bindTools(tools);
+
+  config.writer?.(`Calling LLM >>>>>`);
+
   const response = await llmWithToos.invoke([
     {
       role: 'system',
       content: `You are a helpful expense tracking assistant. Current datetime: ${new Date().toISOString()}.
       Call add_expense tool to add the expense to database.
-      Call get_expenses tool to get the list of expenses for given date range`,
+      Call get_expenses tool to get the list of expenses for given date range.
+      Call generate_expense_chart tool only when user needs to visualize the expenses.`,
     },
     ...state.messages,
   ]);
@@ -67,7 +73,15 @@ function shouldContinue(
 function shouldCallModel(
   state: typeof MessagesAnnotation.State
 ) {
-  // todo: change this when chart tool will be implemented
+  const messages = state.messages;
+  const lastMessage = messages.at(-1) as ToolMessage;
+
+  const message = JSON.parse(lastMessage.content as string);
+
+  if (message.type == 'chart') {
+    return '__end__';
+  }
+
   return 'callModel';
 }
 
@@ -84,6 +98,7 @@ const graph = new StateGraph(MessagesAnnotation)
   })
   .addConditionalEdges('tools', shouldCallModel, {
     callModel: 'callModel',
+    __end__: '__end__',
   });
 
 const agent = graph.compile({
@@ -91,19 +106,26 @@ const agent = graph.compile({
 });
 
 async function main() {
-  const response = await agent.invoke(
+  const response = await agent.stream(
     {
       messages: [
         {
           role: 'user',
-          content: 'How much i have spent this month?',
+          content: 'hi',
         },
       ],
     },
-    { configurable: { thread_id: '1' } }
+    {
+      streamMode: ['updates', 'custom'],
+      configurable: { thread_id: '1' },
+    }
   );
 
-  console.log(JSON.stringify(response, null, 2));
+  for await (const chunk of response) {
+    console.log('Chunk', chunk);
+  }
+
+  // console.log(JSON.stringify(response, null, 2));
 }
 
 main();
