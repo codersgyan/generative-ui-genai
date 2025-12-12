@@ -1,8 +1,48 @@
+import { useEffect, useState } from 'react';
+import { fetchEventSource } from '@microsoft/fetch-event-source';
 import { ChatInput } from './ChatInput';
 import { ChatMessage } from './ChatMessage';
 
-const messages = ['message1'];
 export function ChatContainer() {
+  const [messages, setMessages] = useState<string[]>([]);
+
+  useEffect(() => {
+    async function submitQuery() {
+      await fetchEventSource('http://localhost:4100/chat', {
+        onmessage(ev) {
+          console.log(ev.event);
+          console.log(ev.data);
+        },
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({ query: 'HI' }),
+      });
+    }
+
+    submitQuery();
+
+    // fetch('/chat', { method: 'POST', body: '' });
+
+    // const evtSource = new EventSource(
+    //   'http://localhost:4100/chat'
+    // );
+
+    // evtSource.addEventListener('open', () => {
+    //   console.log('connection opened!');
+    // });
+
+    // evtSource.addEventListener('cgPing', (event) => {
+    //   console.log('Received eventName: ', event.type);
+    //   // setMessages((messages) => [...messages, event.data]);
+    // });
+
+    // evtSource.addEventListener('message', (data) => {
+    //   console.log('Received message: ', data);
+    // });
+  }, []);
+
   return (
     <div className="flex flex-col h-screen w-full bg-zinc-950">
       {/* Header */}
