@@ -1052,3 +1052,53 @@ Chunk [
     ls_stop: undefined
   }
 ]
+
+
+
+
+
+Chunk [
+  "messages",
+  [
+    {
+      "lc": 1,
+      "type": "constructor",
+      "id": [
+        "langchain_core",
+        "messages",
+        "AIMessageChunk"
+      ],
+      "kwargs": {
+        "content": "-",
+        "tool_call_chunks": [],
+        "additional_kwargs": {},
+        "id": "chatcmpl-CltF4dJ8NGHy2HesC6JzZjuktEtGK",
+        "response_metadata": {
+          "model_provider": "openai",
+          "usage": {}
+        },
+        "tool_calls": [],
+        "invalid_tool_calls": []
+      }
+    },
+    {
+      "tags": [],
+      "thread_id": "1",
+      "langgraph_step": 5,
+      "langgraph_node": "callModel",
+      "langgraph_triggers": [
+        "branch:to:callModel"
+      ],
+      "langgraph_path": [
+        "__pregel_pull",
+        "callModel"
+      ],
+      "langgraph_checkpoint_ns": "callModel:9163eddb-0471-58be-8265-e9833583c3f0",
+      "__pregel_task_id": "9163eddb-0471-58be-8265-e9833583c3f0",
+      "checkpoint_ns": "callModel:9163eddb-0471-58be-8265-e9833583c3f0",
+      "ls_provider": "openai",
+      "ls_model_name": "gpt-5-mini",
+      "ls_model_type": "chat"
+    }
+  ]
+]

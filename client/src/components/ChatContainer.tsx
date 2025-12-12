@@ -1,29 +1,53 @@
-import { useEffect, useState } from 'react'
-import { fetchEventSource } from '@microsoft/fetch-event-source'
-import { ChatInput } from './ChatInput'
-import { ChatMessage } from './ChatMessage'
+import { useEffect, useState } from 'react';
+import { fetchEventSource } from '@microsoft/fetch-event-source';
+import { ChatInput } from './ChatInput';
+import { ChatMessage } from './ChatMessage';
+
+type StreamMessage =
+  | {
+      type: 'ai';
+      payload: { text: string };
+    }
+  | {
+      type: 'toolCall:start';
+      payload: {
+        name: string;
+        args: Record<string, any>;
+      };
+    }
+  | {
+      type: 'tool';
+      payload: {
+        name: string;
+        result: Record<string, any>;
+      };
+    };
 
 export function ChatContainer() {
-  const [messages, setMessages] = useState<string[]>([])
+  const [messages, setMessages] = useState<string[]>([]);
 
   async function submitQuery(userInput: string) {
     await fetchEventSource('http://localhost:4100/chat', {
       onmessage(ev) {
-        console.log(ev.event)
-        console.log(ev.data)
+        console.log(ev.event);
+        const parsedData = JSON.parse(
+          ev.data
+        ) as StreamMessage;
+
+        console.log(parsedData);
       },
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',
       },
       body: JSON.stringify({ query: userInput }),
-    })
+    });
   }
 
   const onSubmit = (userInput: string) => {
-    console.log('user input', userInput)
-    submitQuery(userInput)
-  }
+    console.log('user input', userInput);
+    submitQuery(userInput);
+  };
 
   return (
     <div className="flex flex-col h-screen w-full bg-zinc-950">
@@ -142,5 +166,5 @@ export function ChatContainer() {
         <ChatInput onSubmit={onSubmit} />
       </div>
     </div>
-  )
+  );
 }
