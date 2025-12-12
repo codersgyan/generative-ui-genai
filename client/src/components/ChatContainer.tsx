@@ -1,47 +1,29 @@
-import { useEffect, useState } from 'react';
-import { fetchEventSource } from '@microsoft/fetch-event-source';
-import { ChatInput } from './ChatInput';
-import { ChatMessage } from './ChatMessage';
+import { useEffect, useState } from 'react'
+import { fetchEventSource } from '@microsoft/fetch-event-source'
+import { ChatInput } from './ChatInput'
+import { ChatMessage } from './ChatMessage'
 
 export function ChatContainer() {
-  const [messages, setMessages] = useState<string[]>([]);
+  const [messages, setMessages] = useState<string[]>([])
 
-  useEffect(() => {
-    async function submitQuery() {
-      await fetchEventSource('http://localhost:4100/chat', {
-        onmessage(ev) {
-          console.log(ev.event);
-          console.log(ev.data);
-        },
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({ query: 'HI' }),
-      });
-    }
+  async function submitQuery(userInput: string) {
+    await fetchEventSource('http://localhost:4100/chat', {
+      onmessage(ev) {
+        console.log(ev.event)
+        console.log(ev.data)
+      },
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ query: userInput }),
+    })
+  }
 
-    submitQuery();
-
-    // fetch('/chat', { method: 'POST', body: '' });
-
-    // const evtSource = new EventSource(
-    //   'http://localhost:4100/chat'
-    // );
-
-    // evtSource.addEventListener('open', () => {
-    //   console.log('connection opened!');
-    // });
-
-    // evtSource.addEventListener('cgPing', (event) => {
-    //   console.log('Received eventName: ', event.type);
-    //   // setMessages((messages) => [...messages, event.data]);
-    // });
-
-    // evtSource.addEventListener('message', (data) => {
-    //   console.log('Received message: ', data);
-    // });
-  }, []);
+  const onSubmit = (userInput: string) => {
+    console.log('user input', userInput)
+    submitQuery(userInput)
+  }
 
   return (
     <div className="flex flex-col h-screen w-full bg-zinc-950">
@@ -157,8 +139,8 @@ export function ChatContainer() {
 
       {/* Input Area */}
       <div className="shrink-0 w-full">
-        <ChatInput />
+        <ChatInput onSubmit={onSubmit} />
       </div>
     </div>
-  );
+  )
 }

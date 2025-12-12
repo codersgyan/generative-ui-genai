@@ -1,36 +1,47 @@
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef, useEffect } from 'react'
 
-export function ChatInput() {
-  const [input, setInput] = useState('');
-  const textareaRef = useRef<HTMLTextAreaElement>(null);
+type Props = {
+  onSubmit: (userInput: string) => void
+}
+
+export function ChatInput({ onSubmit }: Props) {
+  const [input, setInput] = useState('')
+  const textareaRef = useRef<HTMLTextAreaElement>(null)
 
   const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (input.trim()) {
-      console.log('You typed:', input.trim());
-      setInput('');
+    e.preventDefault()
+    const userInput = input.trim()
+    if (userInput) {
+      onSubmit(userInput)
+      setInput('')
       if (textareaRef.current) {
-        textareaRef.current.style.height = 'auto';
+        textareaRef.current.style.height = 'auto'
       }
     }
-  };
+  }
 
   const handleKeyDown = (
     e: React.KeyboardEvent<HTMLTextAreaElement>
   ) => {
     if (e.key === 'Enter' && !e.shiftKey) {
-      e.preventDefault();
-      console.log('You typed:', input.trim());
-      // handle submit here...
+      e.preventDefault()
+      const userInput = input.trim()
+
+      onSubmit(userInput)
+      setInput('')
+
+      if (textareaRef.current) {
+        textareaRef.current.style.height = 'auto'
+      }
     }
-  };
+  }
 
   useEffect(() => {
     if (textareaRef.current) {
-      textareaRef.current.style.height = 'auto';
-      textareaRef.current.style.height = `${textareaRef.current.scrollHeight}px`;
+      textareaRef.current.style.height = 'auto'
+      textareaRef.current.style.height = `${textareaRef.current.scrollHeight}px`
     }
-  }, [input]);
+  }, [input])
 
   return (
     <div className="bg-zinc-950 backdrop-blur-xl w-full">
@@ -68,5 +79,5 @@ export function ChatInput() {
         </form>
       </div>
     </div>
-  );
+  )
 }
